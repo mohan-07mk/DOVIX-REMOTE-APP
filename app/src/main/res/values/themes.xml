@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.BoxRemote" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#B6FF00</item>
+    </style>
+</resources>
